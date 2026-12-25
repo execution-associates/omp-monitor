@@ -6,7 +6,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/Orange-County-AI/omp-monitor.git"
+		"url": "git+https://github.com/execution-associates/omp-monitor.git"
 	},
 	"type": "module",
 	"omp": {
