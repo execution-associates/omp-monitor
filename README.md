@@ -9,7 +9,7 @@ This is the omp equivalent of Claude Code's `Monitor` tool, plus what a resident
 ## Install
 
 ```sh
-git clone https://github.com/Orange-County-AI/omp-monitor.git
+git clone https://github.com/execution-associates/omp-monitor.git
 ```
 
 Then pick one. The extension needs no build step, no compile step, and no environment variables.
